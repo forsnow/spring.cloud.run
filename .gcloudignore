@@ -14,6 +14,6 @@ coverage/
 *.map
 *.d.ts
 *.tsbuildinfo
-src/
-firestore.rules
-firebase-blueprint.json
+/src/
+/firestore.rules
+/firebase-blueprint.json
