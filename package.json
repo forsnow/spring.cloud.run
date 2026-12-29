@@ -1,0 +1,23 @@
+{
+  "name": "spring-blog",
+  "version": "1.0.0",
+  "description": "Minimalist personal blog for spring.cloud.run with Markdown publishing and owner-only admin.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --format=esm --minify --target=es2022 --outfile=public/app.bundle.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dompurify": "^3.2.4",
+    "firebase": "^11.4.0",
+    "firebase-admin": "^13.2.0",
+    "marked": "^15.0.7"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.1"
+  }
+}
